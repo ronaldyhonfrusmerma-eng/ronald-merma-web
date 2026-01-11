@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ronald Merma | Web Profesional</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<header class="hero" id="inicio">
+    <nav class="navbar">
+        <div class="logo">RM</div>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero-content fade-in">
+        <h1>Ronald Merma</h1>
+        <p>Desarrollador web en crecimiento, creando proyectos reales.</p>
+        <a href="#dashboard" class="btn">Ver Dashboard</a>
+    </div>
+</header>
+
+<main>
+
+<section class="dashboard fade-in" id="dashboard">
+    <h2>Dashboard</h2>
+
+    <div class="stats">
+        <div class="stat-card">
+            <span class="number" data-target="12">0</span>
+            <p>Proyectos</p>
+        </div>
+
+        <div class="stat-card">
+            <span class="number" data-target="320">0</span>
+            <p>Horas de estudio</p>
+        </div>
+
+        <div class="stat-card">
+            <span class="number" data-target="6">0</span>
+            <p>Tecnologías</p>
+        </div>
+    </div>
+</section>
+
+<section class="skills fade-in" id="habilidades">
+    <h2>Habilidades</h2>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <div class="bar"><span data-width="70%"></span></div>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <div class="bar"><span data-width="65%"></span></div>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <div class="bar"><span data-width="50%"></span></div>
+        </div>
+    </div>
+</section>
+
+<section class="contact fade-in" id="contacto">
+    <h2>Contacto</h2>
+    <form class="contact-form">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea placeholder="Tu mensaje" required></textarea>
+        <button class="btn">Enviar</button>
+    </form>
+</section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 — Ronald Merma</p>
+</footer>
+
+<script src="./js/main.js"></script>
+</body>
+</html>
